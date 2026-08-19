@@ -7,3 +7,5 @@ build/
 .env.local
 *.log
 .vite/
+.vercel
+backend/public/
